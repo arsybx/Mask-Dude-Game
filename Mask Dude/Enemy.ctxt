@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Enemy
+comment0.text=\r\n\ Kelas\ Enemy\ (Angry\ Pig)\r\n\ Musuh\ berjalan\ bolak-balik\ di\ sekitar\ posisi\ awal.\r\n\ Jarak\ gerak\ otomatis\ berdasarkan\ titik\ spawn\ (addObject).\r\n
+comment1.params=
+comment1.target=Enemy()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ moveEnemy()
+comment4.params=
+comment4.target=void\ animateWalk()
+comment5.params=
+comment5.target=void\ loadAnimation()
+numComments=6

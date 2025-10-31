@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=InfoWorld
+comment0.text=\r\n\ Kelas\ InfoWorld\ \u2014\ menampilkan\ background\ berlapis\ dan\ menambahkan\ objek.\r\n
+comment1.params=
+comment1.target=InfoWorld()
+comment2.params=
+comment2.target=void\ setLayeredBackground()
+comment2.text=\r\n\ Menyusun\ background\ menjadi\ beberapa\ lapisan\:\ 01\ (paling\ belakang)\ \u2192\ 04\ (paling\ depan)\r\n
+comment3.params=
+comment3.target=void\ prepareWorld()
+comment3.text=\r\n\ Menambahkan\ objek\ dalam\ world.\r\n
+comment4.params=
+comment4.target=void\ generatePlatforms()
+comment5.params=
+comment5.target=void\ act()
+numComments=6

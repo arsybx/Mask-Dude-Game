@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Level2
+comment0.text=\r\n\ Kelas\ MyWorld\ merupakan\ world\ utama\ dalam\ game\ platformer.\r\n\ Menampilkan\ background\ dan\ akan\ menampung\ objek\ seperti\ player,\ enemy,\ dan\ platform.\r\n
+comment1.params=
+comment1.target=Level2()
+comment1.text=\r\n\ Constructor\ untuk\ objek\ MyWorld.\r\n
+comment2.params=
+comment2.target=void\ prepareWorld()
+comment2.text=\r\n\ Method\ untuk\ menyiapkan\ elemen\ awal\ di\ world.\r\n
+comment3.params=
+comment3.target=void\ setLayeredBackground()
+comment4.params=
+comment4.target=void\ generatePlatforms()
+comment4.text=\r\n\ Membuat\ platform\ tanah\ penuh\ &\ tebing\ kiri\u2013kanan\ berbentuk\ upside-down\ (piramid\ terbalik\ rendah).\r\n
+numComments=5

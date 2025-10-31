@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Moveable
+comment0.text=\r\n\ Interface\ Moveable\r\n\ Digunakan\ untuk\ objek\ yang\ bisa\ bergerak\ dalam\ game\ (misalnya\ Player,\ Enemy,\ dll).\r\n
+comment1.params=
+comment1.target=void\ moveLeft()
+comment2.params=
+comment2.target=void\ moveRight()
+comment3.params=
+comment3.target=void\ jump()
+comment4.params=
+comment4.target=void\ applyGravity()
+numComments=5
