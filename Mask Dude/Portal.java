@@ -26,7 +26,7 @@ public class Portal extends Actor {
         if (player == null) return;
 
         // 🔹 Portal2 aktif setelah 3 apel
-        if (!isActive && player.getApplesCollected() >= 50) { //harus 6 apple
+        if (!isActive && player.getApplesCollected() >= 5) { //harus 6 apple
             isActive = true;
             // System.out.println("Portal2 aktif! Kamu bisa masuk ke level berikutnya.");
         }
